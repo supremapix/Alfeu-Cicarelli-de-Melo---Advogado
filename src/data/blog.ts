@@ -13,6 +13,9 @@ export interface BlogPost {
   articleSection: string;
   readTime: string;
   editorialHistory?: boolean;
+  spDigital?: boolean;
+  coverCaption?: string;
+  faq?: { q: string; a: string }[];
   cover?: { path: string; alt: string; width: number; height: number };
 }
 

@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import { SITE_URL } from '../data/site';
-interface SEOProps { title: string; description: string; keywords?: string; canonical?: string; customSchema?: object; ogType?: string; ogImage?: { path: string; alt: string; width: number; height: number }; noindex?: boolean; }
+interface SEOProps { title: string; description: string; keywords?: string; canonical?: string; customSchema?: object | object[]; ogType?: string; ogImage?: { path: string; alt: string; width: number; height: number }; noindex?: boolean; }
 export function SEO({ title, description, keywords, canonical, customSchema, ogType = 'website', ogImage, noindex = false }: SEOProps) {
   const { pathname } = useLocation();
   const url = SITE_URL + (canonical ? new URL(canonical, SITE_URL).pathname : pathname);

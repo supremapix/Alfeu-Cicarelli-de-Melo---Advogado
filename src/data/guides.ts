@@ -1,5 +1,85 @@
 import type { BlogPost } from "./blog";
 export const guides: BlogPost[] = [
+{
+  "articleSection": "Direito da Saúde Suplementar em São Paulo",
+  "author": "Cicarelli Sociedade de Advogados",
+  "content": "Depois de uma cirurgia, de um AVC ou de uma lesão, é comum o paciente em São Paulo receber prescrição de fisioterapia com número de sessões e frequência definidos — e, ao procurar a operadora, ouvir que as sessões acabaram, que a rede não tem vaga ou que o tratamento não seria coberto. Este guia é informativo e não substitui a análise individual do contrato, da prescrição e da negativa.\n\n## A fisioterapia está no rol da ANS?\n\nA fisioterapia consta do rol de procedimentos e eventos em saúde da Agência Nacional de Saúde Suplementar (ANS) quando indicada pelo profissional assistente, observadas as diretrizes de utilização aplicáveis a cada situação clínica. O rol define a cobertura mínima obrigatória dos planos regulamentados; o contrato pode prever cobertura maior, nunca menor que o mínimo legal. A Lei 9.656/1998 disciplina os planos privados de assistência à saúde e a atuação da ANS nesse tema.\n\nNa prática, a discussão costuma estar nos detalhes: quantidade de sessões autorizadas, frequência semanal, técnica prescrita, local de realização (clínica, hospital ou domicílio) e continuidade do tratamento após reavaliação. Um limite genérico, aplicado sem considerar a prescrição e a evolução do paciente, pode ser questionado — mas a conclusão depende das provas de cada caso.\n\n## Negativas e limites mais comuns\n\n- **Sessões esgotadas:** a operadora autoriza um pacote inicial e recusa a continuidade mesmo com nova prescrição fundamentada.\n- **Rede sem vaga ou inviável:** indicam-se clínicas distantes ou sem agenda em prazo razoável para quem mora, por exemplo, no Tatuapé ou no Pinheiros e precisa de sessões várias vezes por semana.\n- **Exigência repetida de laudos:** pedidos sucessivos de relatórios que atrasam a autorização sem justificativa clara.\n- **Recusa de fisioterapia domiciliar:** quando o profissional prescreve atendimento em casa por limitação de mobilidade, a operadora tenta impor deslocamento à clínica.\n- **Redução da frequência:** autorização de menos sessões por semana do que o prescrito, sem fundamentação clínica individualizada.\n\n## Documentos para organizar desde o início\n\n- Prescrição e relatório do profissional assistente, com diagnóstico (CID), técnica, número de sessões, frequência e objetivo do tratamento.\n- Negativa formal da operadora, com data e número de protocolo; se a recusa foi verbal, peça o registro por escrito.\n- Contrato do plano, carteirinha e eventuais comunicados sobre rede credenciada.\n- Comprovantes de sessões pagas de forma particular, com notas e relatórios de evolução.\n- Registros de tentativas de agendamento na rede indicada, com datas e respostas.\n\nO roteiro de [organização de documentos](/blog/documentos-atendimento-plano-saude) ajuda a montar essa pasta sem expor dados de saúde desnecessariamente.\n\n## Caminhos administrativos e judiciais\n\nO primeiro passo costuma ser a **reconsideração** junto à operadora, com a prescrição atualizada e o pedido de fundamentação da negativa. Persistindo a recusa, é possível registrar **reclamação na ANS**, inclusive pela Notificação de Intermediação Preliminar (NIP), canal oficial de intermediação de conflitos entre beneficiários e operadoras. O guia sobre [protocolo da operadora, ANS e TJSP](/blog/protocolo-ans-consulta-processo-tjsp) explica como acompanhar cada registro sem confundir os canais.\n\nQuando há risco de regressão do quadro, perda de janela de reabilitação ou outro perigo de dano, a avaliação jurídica pode considerar ação perante o Tribunal de Justiça de São Paulo (TJSP), inclusive com pedido de tutela de urgência nos termos do art. 300 do Código de Processo Civil, que exige probabilidade do direito e perigo de dano ou risco ao resultado útil do processo. Não há garantia de resultado, de prazo ou de concessão de liminar: a decisão depende do juiz, das provas e das circunstâncias.\n\nVeja também as [áreas de atuação](/areas-de-atuacao) do escritório em Direito da Saúde Suplementar, o guia sobre [negativa de cobertura do plano de saúde](/blog/negativa-cobertura-plano-de-saude-o-que-fazer) e o artigo sobre [reembolso médico negado ou pago a menor](/blog/reembolso-medico-negado-pago-a-menor-direitos).\n\n## Atendimento digital para pacientes em São Paulo\n\nA sede informada do escritório é Curitiba/PR. O atendimento divulgado para São Paulo é digital — análise de documentos à distância, contrato escrito e observância das diretrizes éticas da OAB — e não indica filial ou endereço presencial na capital paulista. Para falar sobre um caso concreto, use a página de [contato](/contato).\n\n## Perguntas frequentes\n\n### O plano de saúde pode limitar o número de sessões de fisioterapia?\n\nDepende do contrato, do rol da ANS e da prescrição do profissional assistente. Limites genéricos que inviabilizam o tratamento prescrito podem ser questionados administrativa ou judicialmente, conforme as provas do caso concreto, sem garantia de êxito.\n\n### Preciso da negativa por escrito para contestar?\n\nSim, a negativa formal com número de protocolo é documento central para a reconsideração junto à operadora, para a reclamação na ANS e para uma eventual ação. Guarde também a prescrição e o relatório do profissional assistente.\n\n### Paguei fisioterapia particular. Posso pedir reembolso?\n\nGuarde notas, recibos e relatórios das sessões. O reembolso depende do contrato, da rede credenciada disponível e das circunstâncias da negativa, e é avaliado caso a caso.\n\n### O atendimento do escritório para São Paulo é presencial?\n\nNão. A sede informada é Curitiba/PR e o atendimento divulgado para São Paulo é digital, com análise de documentos à distância e atuação perante o TJSP quando cabível. Isso não indica filial presencial em São Paulo.\n\n---\n\n*Conteúdo informativo, atualizado em 13/12/2026. Fontes oficiais: [Lei 9.656/1998 (Planalto)](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm), [ANS — rol de procedimentos](https://www.gov.br/ans/pt-br/assuntos/consumidor/o-que-o-seu-plano-de-saude-deve-cobrir-1/o-que-e-o-rol-de-procedimentos-e-evento-em-saude) e [Código de Processo Civil, art. 300 (Planalto)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm). Não substitui avaliação médica ou jurídica individual e não garante resultado ou prazo.*",
+  "cover": {
+    "alt": "Fisioterapeuta orientando paciente com faixa elástica em clínica em São Paulo, com logo e contatos da Cicarelli no rodapé",
+    "height": 800,
+    "path": "/editorial/plano-fisioterapia-sao-paulo.svg",
+    "width": 1200
+  },
+  "coverCaption": "Imagem ilustrativa de sessão de fisioterapia; não retrata paciente ou caso do escritório.",
+  "date": "13 de dezembro de 2026",
+  "dateModified": "2026-12-13",
+  "datePublished": "2026-12-13",
+  "excerpt": "Negativa ou limite de sessões de fisioterapia em São Paulo: cobertura no rol da ANS, documentos, reconsideração, reclamação na ANS e avaliação no TJSP, sem promessa de resultado.",
+  "faq": [
+    {
+      "a": "Depende do contrato, do rol da ANS e da prescrição do profissional assistente. Limites genéricos que inviabilizam o tratamento prescrito podem ser questionados administrativa ou judicialmente, conforme as provas do caso concreto, sem garantia de êxito.",
+      "q": "O plano de saúde pode limitar o número de sessões de fisioterapia?"
+    },
+    {
+      "a": "Sim, a negativa formal com número de protocolo é documento central para a reconsideração junto à operadora, para a reclamação na ANS e para uma eventual ação. Guarde também a prescrição e o relatório do profissional assistente.",
+      "q": "Preciso da negativa por escrito para contestar?"
+    },
+    {
+      "a": "Guarde notas, recibos e relatórios das sessões. O reembolso depende do contrato, da rede credenciada disponível e das circunstâncias da negativa, e é avaliado caso a caso.",
+      "q": "Paguei fisioterapia particular. Posso pedir reembolso?"
+    },
+    {
+      "a": "Não. A sede informada é Curitiba/PR e o atendimento divulgado para São Paulo é digital, com análise de documentos à distância e atuação perante o TJSP quando cabível. Isso não indica filial presencial em São Paulo.",
+      "q": "O atendimento do escritório para São Paulo é presencial?"
+    }
+  ],
+  "id": "fisioterapia-sessoes-sp",
+  "readTime": "6 min de leitura",
+  "slug": "plano-de-saude-negou-fisioterapia-sessoes-sao-paulo",
+  "spDigital": true,
+  "tag": "Fisioterapia e reabilitação",
+  "title": "Plano de saúde negou fisioterapia ou limitou sessões em São Paulo? Entenda os caminhos"
+},
+{
+  "articleSection": "Direito da Saúde Suplementar em São Paulo",
+  "author": "Cicarelli Sociedade de Advogados",
+  "content": "Em uma crise de saúde mental, famílias em São Paulo por vezes enfrentam, ao mesmo tempo, a urgência clínica e uma resposta negativa do plano de saúde: recusa da internação psiquiátrica, limite curto de dias ou indicação de clínica inviável. Este texto é informativo, não substitui avaliação médica ou jurídica individual e não promete resultado.\n\n## Emergência primeiro\n\nSe houver risco iminente para o paciente ou para terceiros, procure atendimento de emergência imediatamente: SAMU pelo telefone 192. Para apoio emocional e prevenção do suicídio, o Centro de Valorização da Vida (CVV) atende gratuitamente pelo 188, de forma sigilosa. Questões de cobertura são tratadas depois da estabilização, com os documentos organizados.\n\n## O que os planos devem cobrir em saúde mental\n\nA cobertura de saúde mental integra os planos com segmentação hospitalar, observados o rol de procedimentos da ANS, as diretrizes de utilização e o contrato. A Lei 9.656/1998 estabelece as regras gerais dos planos privados de assistência à saúde, e a ANS regula a cobertura mínima obrigatória. Cláusulas ou práticas que esvaziem a cobertura justamente na urgência podem ser questionadas, conforme o caso concreto e as provas disponíveis.\n\n## Situações frequentes de recusa ou limite\n\n- **Alegação de doença ou lesão preexistente** para negar a internação, mesmo em quadro agudo.\n- **Limite de dias sem reavaliação**, com alta programada apesar de relatório da equipe assistente indicando continuidade.\n- **Clínica distante ou sem vaga**, inviável para a família que mora, por exemplo, no Centro ou no Tatuapé e precisa acompanhar o tratamento.\n- **Alta precoce contestada** pela equipe que acompanha o paciente, sem fundamentação clínica individualizada da operadora.\n- **Exigências administrativas sucessivas** que atrasam a autorização em momento de urgência.\n\n## Documentos que fazem diferença\n\n- Relatório do psiquiatra ou da equipe assistente, com diagnóstico, risco, necessidade da internação e tempo estimado.\n- Negativa formal da operadora, com data, fundamentação e número de protocolo; se foi verbal, peça por escrito.\n- Contrato do plano, carteirinha e registros do atendimento de urgência.\n- Comunicações com a operadora e com as clínicas indicadas, com datas e respostas sobre vagas.\n\nDados de saúde são dados pessoais sensíveis pela Lei Geral de Proteção de Dados: compartilhe laudos apenas pelos canais confirmados com o destinatário. O guia de [organização de documentos](/blog/documentos-atendimento-plano-saude) traz um roteiro prático.\n\n## Caminhos: reconsideração, ANS e TJSP\n\nCom o relatório atualizado, cabe **reconsideração imediata** junto à operadora. Também é possível registrar **reclamação na ANS**, inclusive pela Notificação de Intermediação Preliminar (NIP). O artigo sobre [protocolo da operadora, ANS e processo no TJSP](/blog/protocolo-ans-consulta-processo-tjsp) explica como acompanhar cada canal.\n\nQuando a demora coloca o paciente em risco, a avaliação jurídica pode considerar ação perante o Tribunal de Justiça de São Paulo (TJSP) com pedido de tutela de urgência, nos termos do art. 300 do Código de Processo Civil — probabilidade do direito e perigo de dano. Não há garantia de concessão, de resultado ou de prazo: cada decisão depende das provas e do entendimento do juiz no caso concreto. Veja também o guia sobre [cirurgia ou internação negada e liminar](/blog/plano-de-saude-negou-cirurgia-internacao-liminar) e as [áreas de atuação](/areas-de-atuacao) em Direito da Saúde Suplementar.\n\n## Sigilo e atendimento digital\n\nA sede informada do escritório é Curitiba/PR; o atendimento divulgado para São Paulo é digital, individual e reservado, sem indicação de filial presencial na capital. Para relatar um caso, use a página de [contato](/contato) e confirme antes quais documentos são necessários e qual o canal adequado de envio.\n\n## Perguntas frequentes\n\n### O plano pode limitar os dias de internação psiquiátrica?\n\nDepende do contrato, da segmentação do plano e das normas da ANS. Limites aplicados sem reavaliação clínica podem ser contestados com a necessidade documentada pela equipe assistente, sem garantia de resultado.\n\n### E em situação de emergência?\n\nO atendimento imediato vem primeiro: em risco iminente, acione o SAMU pelo 192; para apoio emocional, o CVV atende pelo 188. Depois da estabilização, organize documentos e peça a negativa formal com protocolo.\n\n### Um familiar pode buscar orientação sobre a negativa?\n\nSim, o familiar pode organizar documentos e buscar informações, respeitadas a vontade, a capacidade e a privacidade do paciente. Dados de saúde são sensíveis e devem ser compartilhados apenas pelos canais confirmados.\n\n### O escritório tem filial presencial em São Paulo?\n\nNão. A sede informada é Curitiba/PR e o atendimento divulgado para São Paulo é digital, sem indicação de filial presencial, com atuação perante o TJSP quando cabível.\n\n---\n\n*Conteúdo informativo, atualizado em 13/12/2026. Fontes oficiais: [Lei 9.656/1998 (Planalto)](https://www.planalto.gov.br/ccivil_03/leis/l9656.htm), [ANS — cobertura assistencial](https://www.gov.br/ans/pt-br/assuntos/consumidor/o-que-o-seu-plano-de-saude-deve-cobrir-1) e [CVV — 188](https://cvv.org.br/). Não substitui avaliação médica ou jurídica individual e não garante resultado ou prazo.*",
+  "cover": {
+    "alt": "Profissional de saúde conversando com familiar em sala clara com vista de São Paulo, com logo e contatos da Cicarelli no rodapé",
+    "height": 800,
+    "path": "/editorial/internacao-psiquiatrica-sao-paulo.svg",
+    "width": 1200
+  },
+  "coverCaption": "Imagem ilustrativa de conversa de cuidado em saúde mental; não retrata paciente ou caso do escritório.",
+  "date": "13 de dezembro de 2026",
+  "dateModified": "2026-12-13",
+  "datePublished": "2026-12-13",
+  "excerpt": "Recusa ou limite de dias de internação psiquiátrica em São Paulo: cobertura, documentos, urgência, ANS e avaliação no TJSP, em caráter informativo e sem promessa de resultado.",
+  "faq": [
+    {
+      "a": "Depende do contrato, da segmentação do plano e das normas da ANS. Limites aplicados sem reavaliação clínica podem ser contestados com a necessidade documentada pela equipe assistente, sem garantia de resultado.",
+      "q": "O plano pode limitar os dias de internação psiquiátrica?"
+    },
+    {
+      "a": "O atendimento imediato vem primeiro: em risco iminente, acione o SAMU pelo 192; para apoio emocional, o CVV atende pelo 188. Depois da estabilização, organize documentos e peça a negativa formal com protocolo.",
+      "q": "E em situação de emergência?"
+    },
+    {
+      "a": "Sim, o familiar pode organizar documentos e buscar informações, respeitadas a vontade, a capacidade e a privacidade do paciente. Dados de saúde são sensíveis e devem ser compartilhados apenas pelos canais confirmados.",
+      "q": "Um familiar pode buscar orientação sobre a negativa?"
+    },
+    {
+      "a": "Não. A sede informada é Curitiba/PR e o atendimento divulgado para São Paulo é digital, sem indicação de filial presencial, com atuação perante o TJSP quando cabível.",
+      "q": "O escritório tem filial presencial em São Paulo?"
+    }
+  ],
+  "id": "internacao-psiquiatrica-sp",
+  "readTime": "6 min de leitura",
+  "slug": "internacao-psiquiatrica-negada-plano-de-saude-sao-paulo",
+  "spDigital": true,
+  "tag": "Saúde mental e internação",
+  "title": "Internação psiquiátrica negada pelo plano de saúde em São Paulo: o que fazer"
+},
   {
     "id": "documentos-atendimento",
     "slug": "documentos-atendimento-plano-saude",

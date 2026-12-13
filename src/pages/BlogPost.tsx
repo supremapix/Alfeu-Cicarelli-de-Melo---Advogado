@@ -47,13 +47,23 @@ export default function BlogPost() {
     "image": post.cover ? { "@type": "ImageObject", "url": "https://sp.cicarelli.adv.br" + post.cover.path, "width": post.cover.width, "height": post.cover.height } : "https://sp.cicarelli.adv.br/og-image.png"
   }
 
+  const faqSchema = post.faq && post.faq.length ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": post.faq.map(item => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": { "@type": "Answer", "text": item.a }
+    }))
+  } : null
+
   return (
     <>
       <SEO 
         title={`${post.title} | Cicarelli Sociedade de Advogados`} 
         description={post.excerpt}
         canonical={`https://sp.cicarelli.adv.br/blog/${post.slug}`}
-        customSchema={articleSchema}
+        customSchema={faqSchema ? [articleSchema, faqSchema] : articleSchema}
         ogType="article"
         ogImage={post.cover}
       />
@@ -92,7 +102,7 @@ export default function BlogPost() {
               {post.cover && <figure className="mb-8">
                 <img src={post.cover.path} alt={post.cover.alt} width={post.cover.width} height={post.cover.height} decoding="async" className="w-full h-auto rounded-2xl" />
                 <figcaption className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm leading-relaxed text-gray-700">
-                  <span>Reconstituição visual ilustrativa; não é fotografia de arquivo.</span>
+                  <span>{post.coverCaption || 'Reconstituição visual ilustrativa; não é fotografia de arquivo.'}</span>
                   <span className="inline-flex items-center gap-2"><img src="/android-chrome-192x192.png" alt="" width="24" height="24" loading="lazy" /> <span>Cicarelli Sociedade de Advogados · <a href="tel:+5541999580015" className="underline">(41) 99958-0015</a></span></span>
                 </figcaption>
               </figure>}
@@ -105,7 +115,7 @@ export default function BlogPost() {
               
               {!post.editorialHistory && <div className="mt-12 pt-8 border-t border-gold/20 flex flex-col items-center bg-navy-light/5 p-8 rounded-2xl">
                 <h3 className="font-serif text-2xl font-bold text-primary mb-4 text-center">Precisa de suporte jurídico especializado?</h3>
-                <p className="text-gray-600 mb-6 text-center max-w-xl">Nossa equipe atua em Curitiba, Região Metropolitana, todo o Paraná e território nacional. Tire suas dúvidas com um especialista.</p>
+                <p className="text-gray-600 mb-6 text-center max-w-xl">{post.spDigital ? 'Atendimento digital para pacientes em São Paulo, com análise individual da documentação e atuação perante o TJSP quando cabível. Conteúdo informativo, sem promessa de resultado ou prazo.' : 'Nossa equipe atua em Curitiba, Região Metropolitana, todo o Paraná e território nacional. Tire suas dúvidas com um especialista.'}</p>
                 <a href="https://wa.me/5541999580015" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-full shadow-lg shadow-green-600/30 transition-all flex items-center">
                   <i className="ri-whatsapp-fill text-2xl mr-2"></i> Falar com Especialista
                 </a>

@@ -35,7 +35,7 @@ export default function BlogPost() {
       "url": "https://sp.cicarelli.adv.br",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://sp.cicarelli.adv.br/android-chrome-512x512.png"
+        "url": "https://sp.cicarelli.adv.br/logo-cicarelli.svg"
       }
     },
     "datePublished": post.datePublished || "2026-05-10T09:00:00-03:00",
@@ -44,7 +44,7 @@ export default function BlogPost() {
       "@type": "WebPage",
       "@id": `https://sp.cicarelli.adv.br/blog/${post.slug}`
     },
-    "image": post.cover ? { "@type": "ImageObject", "url": "https://sp.cicarelli.adv.br" + post.cover.path, "width": post.cover.width, "height": post.cover.height } : "https://sp.cicarelli.adv.br/og-image.png"
+    "image": post.cover ? { "@type": "ImageObject", "url": "https://sp.cicarelli.adv.br" + post.cover.path, "width": post.cover.width, "height": post.cover.height } : "https://sp.cicarelli.adv.br/og-image.svg"
   }
 
   const faqSchema = post.faq && post.faq.length ? {
@@ -102,7 +102,7 @@ export default function BlogPost() {
                 <img src={post.cover.path} alt={post.cover.alt} width={post.cover.width} height={post.cover.height} decoding="async" className="w-full h-auto rounded-2xl" />
                 <figcaption className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm leading-relaxed text-gray-700">
                   <span>{post.coverCaption || 'Reconstituição visual ilustrativa; não é fotografia de arquivo.'}</span>
-                  <span className="inline-flex items-center gap-2"><img src="/android-chrome-192x192.png" alt="Cicarelli Sociedade de Advogados" width="24" height="24" decoding="async" /> <span>Cicarelli Sociedade de Advogados · <a href="tel:+5541999580015" className="underline">(41) 99958-0015</a></span></span>
+                  <span className="inline-flex items-center gap-2"><img src="/logo-cicarelli.svg" alt="Cicarelli Sociedade de Advogados" width="72" height="22" decoding="async" className="rounded bg-white" /> <span>Cicarelli Sociedade de Advogados · <a href="tel:+5541999580015" className="underline">(41) 99958-0015</a></span></span>
                 </figcaption>
               </figure>}
               {post.editorialHistory && <ul className="mb-8 flex flex-wrap gap-2" aria-label="Temas do artigo">

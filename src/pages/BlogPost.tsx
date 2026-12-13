@@ -89,7 +89,6 @@ export default function BlogPost() {
       </HeroSection>
 
       <div className="py-24 bg-gray-lt min-h-screen relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-fixed bg-center opacity-[0.03] pointer-events-none z-0" />
         <div className="container mx-auto px-4 max-w-4xl min-h-screen relative z-10">
           
           <Link to="/blog" className="text-gold hover:text-gold-dk font-medium mb-8 inline-flex items-center uppercase tracking-widest text-xs">
@@ -103,7 +102,7 @@ export default function BlogPost() {
                 <img src={post.cover.path} alt={post.cover.alt} width={post.cover.width} height={post.cover.height} decoding="async" className="w-full h-auto rounded-2xl" />
                 <figcaption className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm leading-relaxed text-gray-700">
                   <span>{post.coverCaption || 'Reconstituição visual ilustrativa; não é fotografia de arquivo.'}</span>
-                  <span className="inline-flex items-center gap-2"><img src="/android-chrome-192x192.png" alt="" width="24" height="24" loading="lazy" /> <span>Cicarelli Sociedade de Advogados · <a href="tel:+5541999580015" className="underline">(41) 99958-0015</a></span></span>
+                  <span className="inline-flex items-center gap-2"><img src="/android-chrome-192x192.png" alt="Cicarelli Sociedade de Advogados" width="24" height="24" decoding="async" /> <span>Cicarelli Sociedade de Advogados · <a href="tel:+5541999580015" className="underline">(41) 99958-0015</a></span></span>
                 </figcaption>
               </figure>}
               {post.editorialHistory && <ul className="mb-8 flex flex-wrap gap-2" aria-label="Temas do artigo">

@@ -125,7 +125,7 @@ export default function BlogPost() {
       </div>
 
       {!post.editorialHistory && <AdvogadoProfile 
-        imageIndex={2} 
+        imageIndex={1} 
         title="Cicarelli Sociedade de Advogados" 
         altText="Cicarelli Sociedade de Advogados - Especialistas em Direito da Saúde e Defesa Médica" 
       />}

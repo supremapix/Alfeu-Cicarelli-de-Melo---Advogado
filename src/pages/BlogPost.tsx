@@ -44,7 +44,7 @@ export default function BlogPost() {
       "@type": "WebPage",
       "@id": `https://sp.cicarelli.adv.br/blog/${post.slug}`
     },
-    "image": post.cover ? { "@type": "ImageObject", "url": "https://sp.cicarelli.adv.br" + post.cover.path, "width": post.cover.width, "height": post.cover.height } : "https://sp.cicarelli.adv.br/og-image.svg"
+    "image": post.cover ? { "@type": "ImageObject", "url": "https://sp.cicarelli.adv.br" + post.cover.path.replace(/\.svg$/, '.jpg'), "width": 1200, "height": 630 } : "https://sp.cicarelli.adv.br/og-image.jpg"
   }
 
   const faqSchema = post.faq && post.faq.length ? {

@@ -41,7 +41,7 @@ for (const route of routes) {
   if (/^<link[\s>]/i.test(tag)) {
    const rel = attributes.get('rel')?.toLowerCase();
    const as = attributes.get('as')?.toLowerCase();
-   if (rel === 'stylesheet' || rel === 'icon' || rel === 'apple-touch-icon' ||
+   if (rel === 'stylesheet' || rel === 'icon' || rel === 'shortcut icon' || rel === 'apple-touch-icon' || rel === 'manifest' ||
        rel === 'modulepreload' || (rel === 'preload' && ['image', 'font', 'script', 'style'].includes(as ?? ''))) {
     assert.ok(isOutputAsset(href), route + ': missing or invalid static asset ' + href);
     continue;

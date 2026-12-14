@@ -10,3 +10,12 @@ coverage/
 .ssr/
 mobile-centro.png
 desktop-centro.png
+
+# Binários de marca gerados no build (scripts/generate-brand-assets.mjs)
+public/og-image.jpg
+public/favicon.ico
+public/favicon.svg
+public/favicon-96x96.png
+public/web-app-manifest-192x192.png
+public/web-app-manifest-512x512.png
+public/editorial/*.jpg

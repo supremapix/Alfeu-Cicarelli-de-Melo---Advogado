@@ -92,7 +92,7 @@ for (const file of fs.readdirSync('public/editorial')) {
   if (!file.endsWith('.svg')) continue;
   const raw = embeddedImage(path.join('public/editorial', file));
   await sharp(raw)
-    .resize(1200, 630, { fit: 'cover', position: 'centre' })
+    .resize(1200, 630, { fit: 'cover', position: 'bottom' })
     .jpeg({ quality: 85 })
     .toFile(path.join('public/editorial', file.replace(/\.svg$/, '.jpg')));
 }
